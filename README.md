@@ -1,7 +1,6 @@
 # Ein Tal oder mehrere Trichter? – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-trichter-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-trichter-demo.streamlit.app/)**
 
 Demo der Reihe **„Landschaften, Einstellung und Vergleich“** in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (Bereich Optimierung, Feld Metaheuristiken und Suche). Sie ist das vierte Stück der Reihe. Das Stück zu den Einzugsgebieten fragt, wohin ein Abstieg führt, und behandelt die lokalen Optima als einzelne Ziele: es genügt dort zu wissen, wie viele es sind und wie groß ihre Einzugsgebiete sind. Diese Annahme hebt die Demo hier auf (Kante `fix`): sie nimmt die Endpunkte als gegeben und misst, **wie sie zueinander liegen**. Zum Stück über die Rauigkeit ist sie ein Kontrast (Kante `kontrast`): dort wird lokal gemessen (Korrelation entlang einer Wanderung), hier global (Lage der Optima zueinander). Ob die hier gemessenen Merkmale bei der Wahl eines Verfahrens helfen, prüft diese Demo nicht; das ist Sache des späteren Stücks zum Auswählen, und bis dahin gilt es als **nicht gesichert**.
 
@@ -366,4 +365,4 @@ Gebaut mit Streamlit, Plotly und NumPy.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Landschaften: Rauigkeit bis Verfahrenswahl](https://sebastianhanisch.net/konzepte-landschaften-einstellung-vergleich.html).

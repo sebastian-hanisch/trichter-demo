@@ -48,7 +48,7 @@ def test_befund_block_stimmt_zeile_fuer_zeile_mit_der_messdatei():
     neu = b.block(DATEN)
     assert b.in_readme(README, neu) == README
     assert neu.count("\n### ") + 1 == 6 and len(neu) > 5000
-    assert "@@" not in README and README.count("TODO") == 1      # einziger Platzhalter: der Live-Link nach dem Deploy
+    assert "@@" not in README and README.count("TODO") == 0      # kein Platzhalter mehr: der Live-Link steht seit dem Deploy
 
 
 def test_die_verdikt_saetze_der_app_stehen_woertlich_in_der_readme():
