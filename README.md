@@ -288,13 +288,13 @@ Stufe der Prüfung in Klammern: **V** = Volltext gelesen, alles andere ist **nic
 * **Presets** (`tests/test_presets.py`: 6 Tests): vollständig, in den Grenzen, paarweise verschieden, Texte passend zu den Werten.
 * **Footer** (`tests/test_footer.py`: 2 Tests).
 * **Laufzeit-Importe** (`tests/test_runtime_imports.py`: 1 Test).
-* **Neuladen der Hilfsmodule** (`tests/test_modul_frisch.py`: 7 Tests).
+* **Neuladen der Hilfsmodule** (`tests/test_modul_frisch.py`: 12 Tests).
 * **Kopie-Test der gemeinsamen Basis** (`tests/test_basis_copy.py`: 20 Tests): Koordinaten, Längen, NK-Werte und Zufalls-Seeds gegen `tests/data/basis_eingefroren.json`, Anfangswerte von SplitMix64.
 * **Nicht geprüft:** eine vollständige Neurechnung der Messdatei unter Linux; ein echter Mausklick im Browser ersetzt die AppTest-Läufe nicht.
 
 ## Tests
 
-308 Tests in 17 Dateien; Laufzeit 53 bis 105 Sekunden mit vier Prozessen (`pytest -n 4`, drei Läufe auf einem Arbeitsplatzrechner unter wechselnder Last). Keine Mutationstests.
+313 Tests in 17 Dateien; Laufzeit 53 bis 105 Sekunden mit vier Prozessen (`pytest -n 4`, drei Läufe auf einem Arbeitsplatzrechner unter wechselnder Last). Keine Mutationstests.
 
 **Zahl → Test** (exakt oder Band):
 

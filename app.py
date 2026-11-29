@@ -9,6 +9,11 @@ Lauffähig mit: streamlit run app.py
 
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import trc_constants as C
 import trc_evaluation as EV
 import trc_landscape as L
@@ -20,9 +25,8 @@ import trc_search as S
 import trc_tabellen as TB
 import trc_tour as T
 import trc_visualization as V
-import modul_frisch
 
-modul_frisch.aktualisieren(__file__)      # geänderte Hilfsmodule nach einem Update neu laden (die Cloud behält sie sonst bis zum Neustart)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Ein Tal oder mehrere Trichter? – Sebastian Hanisch", layout="wide")
 
